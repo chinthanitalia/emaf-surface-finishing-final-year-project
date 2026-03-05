@@ -3,57 +3,78 @@
 
 <head>
 
-<title>Final Year Project</title>
+<title>Electromagnetic Drilling Machine | Engineering Project</title>
 
 <style>
 
 body{
-font-family: Arial;
+font-family: Arial, Helvetica, sans-serif;
 margin:0;
 background:#f4f6f8;
 color:#333;
+line-height:1.6;
 }
 
 header{
 background:#1f2937;
 color:white;
-padding:40px;
+padding:50px 20px;
 text-align:center;
 }
 
+header h1{
+margin:0;
+font-size:32px;
+}
+
+header p{
+margin-top:10px;
+font-size:18px;
+opacity:0.9;
+}
+
 section{
-max-width:900px;
+max-width:950px;
 margin:auto;
-padding:40px;
+padding:40px 20px;
 }
 
 h2{
 border-bottom:2px solid #ddd;
-padding-bottom:10px;
+padding-bottom:8px;
+margin-bottom:20px;
+color:#111827;
+}
+
+ul{
+padding-left:20px;
 }
 
 .gallery{
 display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:20px;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
 margin-top:20px;
 }
 
 .gallery img{
 width:100%;
 border-radius:6px;
-box-shadow:0 4px 10px rgba(0,0,0,0.15);
+box-shadow:0 4px 12px rgba(0,0,0,0.15);
 }
 
 .gallery p{
 text-align:center;
 font-size:14px;
+margin-top:8px;
+color:#555;
 }
 
 footer{
-text-align:center;
-padding:30px;
 background:#e5e7eb;
+text-align:center;
+padding:25px;
+margin-top:40px;
 }
 
 </style>
@@ -70,17 +91,15 @@ background:#e5e7eb;
 
 </header>
 
-
 <section>
 
 <h2>Introduction</h2>
 
 <p>
-This project focuses on the design and development of an electromagnetic drilling machine capable of improving drilling precision and operational efficiency. The machine integrates mechanical components, a lead screw mechanism, and electromagnetic tooling to enable controlled drilling operations on metal workpieces.
+This project presents the design and development of a compact electromagnetic drilling machine aimed at improving drilling precision and operational stability. The system integrates mechanical motion components, a lead screw drive mechanism, and an electromagnetic tool assembly to achieve controlled drilling operations. The design focuses on providing a stable structure and accurate tool positioning while maintaining simplicity and ease of fabrication.
 </p>
 
 </section>
-
 
 <section>
 
@@ -88,82 +107,82 @@ This project focuses on the design and development of an electromagnetic drillin
 
 <ul>
 
-<li>Design a compact drilling machine using electromagnetic technology</li>
+<li>Design and develop a compact drilling machine using electromagnetic technology.</li>
 
-<li>Improve drilling accuracy and stability</li>
+<li>Improve drilling precision through controlled mechanical motion.</li>
 
-<li>Develop a reliable workpiece holding mechanism</li>
+<li>Develop a stable workpiece holding and machine base structure.</li>
 
-<li>Reduce manual effort and improve machining consistency</li>
+<li>Demonstrate a functional prototype for machining applications.</li>
 
 </ul>
 
 </section>
-
 
 <section>
 
 <h2>Working Principle</h2>
 
 <p>
-The machine operates using a lead screw mechanism driven by a motor that controls the vertical movement of the drilling tool. An electromagnetic tool head generates controlled motion to perform drilling operations. The workpiece is securely held in position to ensure accurate machining while the tool gradually penetrates the material.
+The drilling machine operates using a motor-driven lead screw mechanism that controls the vertical movement of the tool assembly. The electromagnetic drilling tool is positioned above the workpiece and gradually moves downward through the lead screw motion. The workpiece holder keeps the material securely fixed while the machine frame ensures stability during the drilling process. This mechanism allows precise and controlled penetration of the drilling tool into the material.
 </p>
 
 </section>
 
-
 <section>
 
-<h2>Machine Design</h2>
+<h2>Machine Design and CAD Model</h2>
 
 <div class="gallery">
 
 <div>
-<img src="cad1.jpg">
-<p>CAD Model of Machine Assembly</p>
+<img src="cad-front-view.jpg">
+<p>CAD Model – Front View</p>
 </div>
 
 <div>
-<img src="cad2.jpg">
-<p>Electromagnetic Tool Mechanism</p>
+<img src="cad-side-view.jpg">
+<p>CAD Model – Side View</p>
 </div>
 
 <div>
-<img src="cad3.jpg">
-<p>Machine Base Design</p>
+<img src="cad-tool-view.jpg">
+<p>Machine Tool Design</p>
 </div>
 
 <div>
-<img src="machine1.jpg">
-<p>Final Fabricated Prototype</p>
+<img src="cad-final-machine.jpg">
+<p>Final Cad Machine</p>
+</div>
+
+<div>
+<img src="final-machine.jpg">
+<p>Final Fabricated Machine Prototype</p>
 </div>
 
 </div>
 
 </section>
-
 
 <section>
 
 <h2>Results</h2>
 
 <p>
-The fabricated prototype successfully demonstrated controlled drilling functionality. The lead screw mechanism enabled precise vertical movement of the tool while the structural design ensured stability during operation. Experimental testing confirmed the feasibility of the proposed design.
+The fabricated prototype demonstrated successful drilling functionality with stable tool motion and reliable structural support. The lead screw mechanism enabled controlled vertical movement of the tool while maintaining alignment with the workpiece. Experimental testing confirmed that the proposed design is capable of performing drilling operations with improved stability and precision.
 </p>
 
 </section>
-
 
 <section>
 
 <h2>Conclusion</h2>
 
 <p>
-The project successfully developed a working prototype of an electromagnetic drilling machine. The design demonstrates the integration of mechanical motion control and electromagnetic tooling for machining applications. The system provides improved precision and can be further optimized for industrial applications.
+The project successfully achieved the design and development of an electromagnetic drilling machine prototype. The system integrates mechanical motion control and electromagnetic tooling to perform drilling operations effectively. The results demonstrate that the design approach is feasible and can serve as a foundation for further development in automated machining systems.
 </p>
 
 </section>
-
 
 <section>
 
@@ -171,25 +190,23 @@ The project successfully developed a working prototype of an electromagnetic dri
 
 <ul>
 
-<li>Automation using microcontrollers or PLC systems</li>
+<li>Integration with microcontroller or PLC-based automation.</li>
 
-<li>Integration with CNC control</li>
+<li>Development of a CNC-based control system.</li>
 
-<li>Improved structural rigidity for heavy machining</li>
+<li>Improvement of machine rigidity for heavy-duty machining.</li>
 
-<li>Sensor integration for automatic tool positioning</li>
+<li>Integration of sensors for automated tool positioning.</li>
 
 </ul>
 
 </section>
-
 
 <footer>
 
 <p>Mechanical Engineering Final Year Project</p>
 
 </footer>
-
 
 </body>
 
